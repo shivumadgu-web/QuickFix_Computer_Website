@@ -1,0 +1,130 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EDF2F7;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #0A2A4A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.tagline {
+    color: #FFFFFF;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 22px;
+}
+
+nav a {
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: underline;
+    display: inline-block;
+    margin: 6px 15px;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    color: #FFD166;
+}
+
+/* CONTENT CARDS */
+.card {
+    background-color: #FFFFFF;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #D0D7DE;
+}
+
+/* HEADINGS */
+.card h2 {
+    color: #0A2A4A;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #1A5CAA;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #222222;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* FLEXBOX SERVICES */
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-item {
+    flex: 1;
+    min-width: 200px;
+    background-color: #F4F7FA;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+/* CONTACT LINK */
+.card a {
+    color: #1A5CAA;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0A2A4A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 18px;
+    font-size: 12px;
+}
+
+footer p {
+    color: #FFFFFF;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        margin: 15px;
+        padding: 22px;
+    }
+
+    .services-container {
+        flex-direction: column;
+    }
+}
